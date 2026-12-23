@@ -1,4 +1,4 @@
-FROM rust:1-bookworm AS surf-browser-entrypoint-build
+FROM rust:1.100.1-bookworm AS surf-browser-entrypoint-build
 
 WORKDIR /workspace
 
