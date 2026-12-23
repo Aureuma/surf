@@ -3,11 +3,11 @@ members = ["crates/surf", "crates/xtask"]
 resolver = "2"
 
 [workspace.package]
-version = "0.3.1"
+version = "0.3.2"
 edition = "2024"
 license = "MIT"
 repository = "https://github.com/Aureuma/surf"
-rust-version = "1.94"
+rust-version = "1.100"
 
 [workspace.dependencies]
 anyhow = "1.0.100"
